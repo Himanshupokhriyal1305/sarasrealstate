@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saras Realty — Ivory County 107 / Cleo County I | Private Site Visits</title>
+  <meta name="description" content="Ultra‑luxury residences in Noida. Explore Ivory County 107 and Cleo County I. Get price sheet & floor plans, and book a private site visit with Saras Realty." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--brand:#111827;--accent:#0ea5e9;--gold:#c8a24a}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+    .glass{backdrop-filter:saturate(180%) blur(12px); background:rgba(255,255,255,.65)}
+    .shadow-soft{box-shadow:0 10px 30px rgba(0,0,0,.08)}
+    .container-bleed{max-width:1200px; margin:0 auto; padding:0 1rem}
+    .badge{border:1px solid rgba(0,0,0,.08);}
+    .sticky-cta{position:fixed; bottom:0; left:0; right:0; z-index:50}
+    .modal{position:fixed; inset:0; display:none; z-index:60}
+    .modal.active{display:block}
+  </style>
+  <!-- JSON-LD (edit placeholders as needed) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Saras Realty",
+    "areaServed": "Noida, Delhi NCR",
+    "url": "https://sarasrealty.in/",
+    "telephone": "+91-XXXXXXXXXX",
+    "address": {"@type":"PostalAddress","addressLocality":"Noida","addressRegion":"UP","addressCountry":"IN"}
+  }
+  </script>
+</head>
+<body class="bg-gradient-to-b from-slate-50 to-white text-slate-800">
+  <!-- Header -->
+  <header class="border-b border-slate-200/70 bg-white/90 glass sticky top-0 z-40">
+    <div class="container-bleed flex items-center justify-between py-3">
+      <div class="flex items-center gap-3">
+        <div class="h-9 w-9 rounded-xl bg-black grid place-items-center text-white font-bold">SR</div>
+        <div>
+          <p class="font-extrabold tracking-tight text-lg">Saras Realty</p>
+          <p class="text-xs text-slate-500">RERA: <span class="font-semibold">UPREARAAGT-11025</span></p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#projects" class="hover:text-slate-900">Projects</a>
+        <a href="#plans" class="hover:text-slate-900">Floor Plans</a>
+        <a href="#amenities" class="hover:text-slate-900">Amenities</a>
+        <a href="#location" class="hover:text-slate-900">Location</a>
+        <a href="#faq" class="hover:text-slate-900">FAQ</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-3">
+        <a id="waHeader" target="_blank" class="px-4 py-2 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700 shadow-soft" href="#">WhatsApp</a>
+        <button class="px-4 py-2 rounded-xl border border-slate-300 hover:bg-slate-100" onclick="openLeadForm()">Get Price Sheet</button>
+      </div>
+      <button class="md:hidden px-3 py-2 border rounded-xl" onclick="openLeadForm()">Enquire</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1600&auto=format&fit=crop')] bg-cover bg-center"></div>
+    <div class="absolute inset-0 bg-black/40"></div>
+    <div class="container-bleed relative py-20 md:py-28 text-white">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/20 ring-1 ring-white/30 mb-4">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+          <span class="text-xs">Private site visits — limited slots</span>
+        </div>
+        <h1 id="projectTitle" class="text-3xl md:text-5xl font-extrabold leading-tight"></h1>
+        <p id="projectSub" class="mt-3 text-lg md:text-xl text-white/90"></p>
+        <ul id="uspList" class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-2 text-white/90"></ul>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <button class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold shadow-soft" onclick="openLeadForm()">Get Price Sheet & Floor Plans</button>
+          <a id="waHero" target="_blank" class="px-6 py-3 rounded-xl bg-white/90 text-slate-900 font-semibold hover:bg-white" href="#">Book Private Site Visit</a>
+        </div>
+        <div class="mt-6 flex items-center gap-4 text-white/80 text-sm">
+          <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4"/></svg>RERA-Compliant</div>
+          <div class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 16h-1v-4h-1m1-4h.01M12 20c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8z"/></svg>Transparent advisory by Saras Realty</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Switcher -->
+  <section id="projects" class="container-bleed py-10">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Select Project</h2>
+      <div class="flex gap-2">
+        <button id="btnIvory" class="px-4 py-2 rounded-xl border border-slate-300 bg-slate-900 text-white">Ivory County 107</button>
+        <button id="btnCleo" class="px-4 py-2 rounded-xl border border-slate-300 hover:bg-slate-100">Cleo County I</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="container-bleed py-6">
+    <div class="grid md:grid-cols-4 gap-4">
+      <div class="p-5 rounded-2xl bg-white shadow-soft border border-slate-100">
+        <h3 class="font-semibold">Prime Noida Address</h3>
+        <p class="mt-1 text-sm text-slate-600">Minutes from key corridors, schools & healthcare.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white shadow-soft border border-slate-100">
+        <h3 class="font-semibold">Curated Luxury</h3>
+        <p class="mt-1 text-sm text-slate-600">Low-density planning with landscaped greens.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white shadow-soft border border-slate-100">
+        <h3 class="font-semibold">Signature Club Life</h3>
+        <p class="mt-1 text-sm text-slate-600">Fitness, wellness, lounges & celebration zones.</p>
+      </div>
+      <div class="p-5 rounded-2xl bg-white shadow-soft border border-slate-100">
+        <h3 class="font-semibold">HNI Advisory</h3>
+        <p class="mt-1 text-sm text-slate-600">End‑to‑end guidance from shortlisting to handover.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floor Plans -->
+  <section id="plans" class="container-bleed py-12">
+    <div class="flex items-end justify-between">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">Configurations & Floor Plans</h2>
+        <p class="text-slate-600 mt-1">Spacious layouts with large decks, utility & natural light.</p>
+      </div>
+      <button class="hidden md:inline-flex px-4 py-2 rounded-xl border border-slate-300 hover:bg-slate-100" onclick="openLeadForm()">Request Detailed Plans</button>
+    </div>
+    <div id="planGrid" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+  </section>
+
+  <!-- Amenities -->
+  <section id="amenities" class="bg-slate-50 border-y">
+    <div class="container-bleed py-12">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Amenities</h2>
+      <p class="text-slate-600 mt-1">Resort-style experiences curated for everyday living.</p>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-white border border-slate-100 shadow-soft">Infinity Pool & Deck</div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-100 shadow-soft">Signature Club Lounge</div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-100 shadow-soft">Fitness & Wellness Studio</div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-100 shadow-soft">Children’s Learning & Play</div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-100 shadow-soft">Amphitheatre & Festival Court</div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-100 shadow-soft">Yoga & Meditation Greens</div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-100 shadow-soft">Café & Concierge</div>
+        <div class="p-5 rounded-2xl bg-white border border-slate-100 shadow-soft">Pet‑Friendly Zones</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section id="location" class="container-bleed py-12">
+    <div class="grid lg:grid-cols-2 gap-6">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">Location Advantage</h2>
+        <ul class="mt-4 space-y-2 text-slate-700 list-disc pl-5">
+          <li>Rapid access to employment hubs & expressways</li>
+          <li>Close to reputed schools, universities & hospitals</li>
+          <li>Balanced urban-lush neighborhood with strong livability</li>
+        </ul>
+        <div class="mt-6 flex gap-3">
+          <a id="waLocation" target="_blank" class="px-5 py-3 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700" href="#">Book Chauffeur‑Assisted Visit</a>
+          <button class="px-5 py-3 rounded-xl border border-slate-300 hover:bg-slate-100" onclick="openLeadForm()">Get Directions & Itinerary</button>
+        </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-soft min-h-[320px]">
+        <!-- Replace with exact map iframe for the chosen project -->
+        <iframe title="Map" src="https://www.google.com/maps?q=Noida&output=embed" width="100%" height="100%" style="min-height:320px; border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="bg-slate-50 border-t">
+    <div class="container-bleed py-12">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Gallery</h2>
+      <p class="text-slate-600 mt-1">Conceptual imagery for representation. Actuals may vary.</p>
+      <div id="gallery" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="container-bleed py-12">
+    <h2 class="text-2xl md:text-3xl font-extrabold">Frequently Asked Questions</h2>
+    <div class="mt-6 divide-y border rounded-2xl overflow-hidden">
+      <details class="group p-5 open:bg-white">
+        <summary class="cursor-pointer font-semibold flex items-center justify-between">What configurations are available?<span class="ml-4 text-slate-400">+</span></summary>
+        <p class="mt-3 text-slate-700">Choose from premium 3, 4 & 5 BHK residences. Share your preference to receive detailed floor plans.</p>
+      </details>
+      <details class="group p-5">
+        <summary class="cursor-pointer font-semibold flex items-center justify-between">Is a private site visit available?<span class="ml-4 text-slate-400">+</span></summary>
+        <p class="mt-3 text-slate-700">Yes — weekday & weekend windows. Chauffeur‑assisted visits can be arranged on request.</p>
+      </details>
+      <details class="group p-5">
+        <summary class="cursor-pointer font-semibold flex items-center justify-between">How do I get the latest price sheet?<span class="ml-4 text-slate-400">+</span></summary>
+        <p class="mt-3 text-slate-700">Submit the form or WhatsApp us; we’ll share updated pricing & availability.</p>
+      </details>
+      <details class="group p-5">
+        <summary class="cursor-pointer font-semibold flex items-center justify-between">Is the project RERA‑registered?<span class="ml-4 text-slate-400">+</span></summary>
+        <p class="mt-3 text-slate-700">Yes — phase‑wise details can be shared for your due diligence.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-200">
+    <div class="container-bleed py-10 grid md:grid-cols-3 gap-8">
+      <div>
+        <p class="font-extrabold text-white">Saras Realty</p>
+        <p class="text-sm mt-2">Registered Real Estate Agent • RERA: <span class="font-semibold">UPREARAAGT-11025</span></p>
+        <p class="text-sm mt-2">Registered Office: Vasundhara, Ghaziabad • Branch: Sector 116, Noida</p>
+      </div>
+      <div>
+        <p class="font-semibold">Contact</p>
+        <p class="text-sm mt-2">Phone: <a id="phoneFooter" href="tel:+91XXXXXXXXXX" class="underline">+91‑XXXXXXXXXX</a></p>
+        <p class="text-sm">WhatsApp: <a id="waFooter" href="#" target="_blank" class="underline">Chat Now</a></p>
+        <p class="text-sm">Email: <a href="mailto:contact@sarasrealty.in" class="underline">contact@sarasrealty.in</a></p>
+      </div>
+      <div>
+        <p class="font-semibold">Compliance</p>
+        <p class="text-xs mt-2 opacity-80">This page is for information & marketing purposes by Saras Realty (Registered Agent). Images are conceptual. Pricing/availability may change. Verify all details before purchase.</p>
+      </div>
+    </div>
+    <div class="text-center text-xs opacity-70 pb-8">© <span id="yr"></span> Saras Realty. All rights reserved.</div>
+  </footer>
+
+  <!-- Sticky CTA (mobile) -->
+  <div class="sticky-cta glass border-t border-slate-200/70 md:hidden">
+    <div class="container-bleed py-3 flex items-center justify-between gap-2">
+      <a id="waSticky" target="_blank" class="flex-1 text-center px-4 py-3 rounded-xl bg-emerald-600 text-white font-semibold" href="#">WhatsApp</a>
+      <a id="callSticky" class="flex-1 text-center px-4 py-3 rounded-xl border border-slate-300 font-semibold" href="tel:+91XXXXXXXXXX">Call</a>
+      <button class="flex-1 text-center px-4 py-3 rounded-xl border border-slate-300 font-semibold" onclick="openLeadForm()">Get Price</button>
+    </div>
+  </div>
+
+  <!-- Lead Form Modal -->
+  <div id="leadModal" class="modal">
+    <div class="absolute inset-0 bg-black/50" onclick="closeLeadForm()"></div>
+    <div class="relative max-w-xl mx-auto mt-24 bg-white rounded-2xl shadow-soft border border-slate-200">
+      <div class="p-6">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h3 class="text-xl font-extrabold">Get Price Sheet & Floor Plans</h3>
+            <p id="formProject" class="text-sm text-slate-600 mt-1"></p>
+          </div>
+          <button class="text-slate-500 hover:text-slate-700" onclick="closeLeadForm()">✕</button>
+        </div>
+        <form class="mt-5 grid gap-4" onsubmit="return submitLead(event)">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="text-sm">Full Name</label>
+              <input id="fName" required class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="Your name" />
+            </div>
+            <div>
+              <label class="text-sm">Phone (OTP)</label>
+              <input id="fPhone" type="tel" required class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="+91…" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="text-sm">Email</label>
+              <input id="fEmail" type="email" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" placeholder="you@example.com" />
+            </div>
+            <div>
+              <label class="text-sm">Budget Range</label>
+              <select id="fBudget" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                <option>— Select —</option>
+                <option>₹2–3 Cr</option>
+                <option>₹3–5 Cr</option>
+                <option>₹5–8 Cr</option>
+                <option>₹8 Cr+</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="text-sm">Configuration</label>
+              <select id="fConfig" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                <option>— Select —</option>
+                <option>3 BHK</option>
+                <option>4 BHK</option>
+                <option>5 BHK</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-sm">Preferred Visit Slot</label>
+              <input id="fSlot" type="datetime-local" class="mt-1 w-full px-3 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            </div>
+          </div>
+          <label class="inline-flex items-center gap-2 text-sm"><input id="fWA" type="checkbox" class="rounded" checked /> WhatsApp me the brochure & updates</label>
+          <button type="submit" class="mt-2 px-5 py-3 rounded-xl bg-emerald-600 text-white font-semibold hover:bg-emerald-700">Submit & Send Brochure</button>
+          <p class="text-xs text-slate-500 mt-2">By submitting, you agree to be contacted by Saras Realty. We respect your privacy.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ----- Simple Project Config (EDIT TEXT/NUMBERS ONLY) -----
+    const PHONE = '+91XXXXXXXXXX'; // TODO: replace with your number
+    const WA_NUMBER = '91XXXXXXXXXX'; // TODO: replace with WhatsApp number (no +)
+
+    const PROJECTS = {
+      ivory: {
+        key: 'ivory',
+        title: 'Ivory County 107 — Ultra‑Luxury Residences',
+        sub: 'Grand 3/4/5 BHK in a prime Noida micro‑market.',
+        usps: [
+          'Low‑density planning with landscaped greens',
+          'Signature club life — fitness, lounge & celebration zones',
+          'Private site visits by appointment only',
+          'End‑to‑end HNI advisory by Saras Realty'
+        ],
+        plans: [
+          {label:'3 BHK', size:'~2000–2300 sq.ft', note:'Request plan'},
+          {label:'4 BHK', size:'~2700–3200 sq.ft', note:'Request plan'},
+          {label:'4 BHK (Premium)', size:'~3900–4700 sq.ft', note:'Request plan'},
+          {label:'5 BHK', size:'~6000–7000+ sq.ft', note:'Request plan'}
+        ],
+        gallery: [
+          'https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop',
+          'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1200&auto=format&fit=crop',
+          'https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=1200&auto=format&fit=crop',
+          'https://images.unsplash.com/photo-1502005229762-cf1b2da7c52f?q=80&w=1200&auto=format&fit=crop'
+        ],
+        waText: encodeURIComponent('Hi, I am interested in Ivory County 107. Please share price sheet & floor plans.'),
+      },
+      cleo: {
+        key: 'cleo',
+        title: 'Cleo County I — Premium Residences',
+        sub: 'Spacious layouts with resort‑inspired amenities & curated greens.',
+        usps: [
+          'Excellent connectivity to city hubs',
+          'Lifestyle clubs, pool, wellness & community spaces',
+          'Private site visits — chauffeur‑assisted on request',
+          'Transparent advisory & documentation support'
+        ],
+        plans: [
+          {label:'3 BHK', size:'~1500–1900+ sq.ft', note:'Request plan'},
+          {label:'4 BHK', size:'~2000–2500+ sq.ft', note:'Request plan'},
+          {label:'4 BHK (Premium)', size:'~2600–3000+ sq.ft', note:'Request plan'},
+          {label:'5 BHK', size:'On request', note:'Request plan'}
+        ],
+        gallery: [
+          'https://images.unsplash.com/photo-1484101403633-562f891dc89a?q=80&w=1200&auto=format&fit=crop',
+          'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop',
+          'https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=1200&auto=format&fit=crop',
+          'https://images.unsplash.com/photo-1505692794403-34cb4b1b4dcd?q=80&w=1200&auto=format&fit=crop'
+        ],
+        waText: encodeURIComponent('Hi, I am interested in Cleo County I. Please share price sheet & floor plans.'),
+      }
+    };
+
+    let current = 'ivory';
+
+    function setProject(key){
+      current = key;
+      const conf = PROJECTS[key];
+      // Title & sub
+      document.getElementById('projectTitle').textContent = conf.title;
+      document.getElementById('projectSub').textContent = conf.sub;
+      // USPs
+      const uspEl = document.getElementById('uspList');
+      uspEl.innerHTML = '';
+      conf.usps.forEach(t=>{
+        const li = document.createElement('li');
+        li.className = 'flex items-start gap-2';
+        li.innerHTML = `<span class="mt-1 h-2 w-2 rounded-full bg-emerald-400"></span><span>${t}</span>`;
+        uspEl.appendChild(li);
+      });
+      // Plans
+      const planGrid = document.getElementById('planGrid');
+      planGrid.innerHTML = '';
+      conf.plans.forEach(p=>{
+        const card = document.createElement('div');
+        card.className = 'p-5 rounded-2xl bg-white border border-slate-100 shadow-soft flex flex-col';
+        card.innerHTML = `<p class="text-sm text-slate-500">${p.label}</p>
+                          <h4 class="text-xl font-bold mt-1">${p.size}</h4>
+                          <p class="text-sm text-slate-600 mt-1">${p.note}</p>
+                          <div class="mt-4 flex gap-2">
+                            <button class="px-4 py-2 rounded-xl bg-slate-900 text-white" onclick="openLeadForm()">Request Plan</button>
+                            <a target="_blank" class="px-4 py-2 rounded-xl border border-slate-300 hover:bg-slate-100" id="waPlanBtn" href="https://wa.me/${WA_NUMBER}?text=${conf.waText}">WhatsApp</a>
+                          </div>`;
+        planGrid.appendChild(card);
+      });
+      // Gallery
+      const gal = document.getElementById('gallery');
+      gal.innerHTML = '';
+      conf.gallery.forEach(src=>{
+        const g = document.createElement('div');
+        g.className = 'aspect-[4/3] bg-slate-200 overflow-hidden rounded-2xl border border-slate-100 shadow-soft';
+        g.innerHTML = `<img src="${src}" alt="Gallery" class="w-full h-full object-cover"/>`;
+        gal.appendChild(g);
+      });
+      // WhatsApp links
+      const waUrl = `https://wa.me/${WA_NUMBER}?text=${conf.waText}`;
+      ['waHeader','waHero','waLocation','waFooter','waSticky'].forEach(id=>{
+        const el = document.getElementById(id);
+        if(el) el.href = waUrl;
+      });
+      // Form project subtitle
+      document.getElementById('formProject').textContent = `Project: ${conf.title}`;
+      // Buttons active state
+      document.getElementById('btnIvory').className = 'px-4 py-2 rounded-xl border border-slate-300 ' + (key==='ivory' ? 'bg-slate-900 text-white' : 'hover:bg-slate-100');
+      document.getElementById('btnCleo').className = 'px-4 py-2 rounded-xl border border-slate-300 ' + (key==='cleo' ? 'bg-slate-900 text-white' : 'hover:bg-slate-100');
+      // Phone links
+      ['callSticky','phoneFooter'].forEach(id=>{
+        const el = document.getElementById(id);
+        if(el) el.href = `tel:${PHONE}`;
+      });
+    }
+
+    // Modal helpers
+    function openLeadForm(){
+      document.getElementById('leadModal').classList.add('active');
+    }
+    function closeLeadForm(){
+      document.getElementById('leadModal').classList.remove('active');
+    }
+
+    function submitLead(e){
+      e.preventDefault();
+      const name = document.getElementById('fName').value.trim();
+      const phone = document.getElementById('fPhone').value.trim();
+      if(!name || !phone){ alert('Please fill your name & phone'); return false; }
+      // Simulate success (replace with your API/CRM POST)
+      alert('Thank you! The brochure & floor plans will be shared on WhatsApp/email. Our RM will contact you shortly.');
+      closeLeadForm();
+      return false;
+    }
+
+    // Init
+    document.getElementById('btnIvory').addEventListener('click', ()=>setProject('ivory'));
+    document.getElementById('btnCleo').addEventListener('click', ()=>setProject('cleo'));
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    setProject('ivory');
+  </script>
+
+  <!-- Tracking placeholders (replace IDs before going live)
+  <script>
+    // GA4
+    // gtag('config', 'G-XXXXXXX');
+    // Meta Pixel
+    // fbq('init', 'XXXXXXXXXXXXXXX'); fbq('track', 'Lead');
+  </script>
+  -->
+</body>
+</html>
